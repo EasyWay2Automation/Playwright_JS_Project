@@ -1,0 +1,28 @@
+[
+  {
+    "firstname": "Rajendra",
+    "lastname": "Mahapatra",
+    "address": "Prasanti Vihar, Patia",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "zipcode": "751024",
+    "phonenumber": "9861688595",
+    "ssn": "87538475",
+    "username": "rajendra.mahapatra",
+    "password": "Test@123",
+    "confirmpassword": "Test@123"
+  },
+  {
+    "firstname": "Ritvaan",
+    "lastname": "Mahapatra",
+    "address": "Prasanti Vihar, Patia",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "zipcode": "751024",
+    "phonenumber": "9439530125",
+    "ssn": "815843595",
+    "username": "ritvaan.mahapatra",
+    "password": "Test@123",
+    "confirmpassword": "Test@123"
+  }
+]
